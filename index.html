@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея файлов</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Галерея файлов</h1>
+        
+        
+        <div class="drop-zone" id="dropZone">
+            <div class="drop-zone-content">
+                <svg class="upload-icon" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="17 8 12 3 7 8"></polyline>
+                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                </svg>
+                <p class="drop-zone-text">Перетащите файлы сюда или нажмите для выбора</p>
+                <input type="file" id="fileInput" multiple hidden>
+            </div>
+        </div>
+
+       
+        <div class="filters">
+            <select id="typeFilter" class="filter-select">
+                <option value="">Фильтр по типу</option>
+                <option value="image">Изображения</option>
+                <option value="video">Видео</option>
+                <option value="audio">Аудио</option>
+                <option value="document">Документы</option>
+                <option value="other">Другое</option>
+            </select>
+            
+            <input type="number" id="sizeFilter" class="filter-input" placeholder="Фильтр по размеру (байт)">
+        </div>
+
+        
+        <div class="files-list" id="filesList">
+            
+        </div>
+    </div>
+
+    <script src="js/FileStorage.js"></script>
+    <script src="js/FileManager.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
